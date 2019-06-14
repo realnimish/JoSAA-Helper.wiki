@@ -8,7 +8,8 @@ Welcome to the JoSAA-Helper wiki!
 
 **## SCOPE of DATA**
 
-The data shown is based upon **GENERAL AIR** in JEE MAIN & JEE ADVANCED in **Other State Quota** and **All India Quote** only!
+* The data shown is based upon **GENERAL AIR** in JEE MAIN & JEE ADVANCED in **Other State Quota** and **All India Quote** only!
+* Opening and Closing Rank are based on **7th round** of JoSAA
 
 ***
 
